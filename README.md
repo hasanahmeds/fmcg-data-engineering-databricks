@@ -27,5 +27,3 @@ This repository contains Databricks/PySpark notebooks and sample data for consol
 These notebooks are intended for a Databricks environment with PySpark, Delta Lake and access to the project source data. Review the hard-coded S3 paths and the workspace `%run` path in the notebooks and update them for your own environment. The parent-company Gold tables must be available before running child-company merge operations. Follow the setup, dimension and fact notebook order.
 
 The archive does not include executable job scheduling or deployment configuration. A dashboard PDF is included as an artifact, not proof of a deployed dashboard. Review pricing merge keys if historical product/year prices must be retained.
-
-**Commit history note:** This Git history was reconstructed from a single final ZIP archive. See `COMMIT_HISTORY_NOTE.md`; the commit dates do not establish the dates on which the original work was performed.
